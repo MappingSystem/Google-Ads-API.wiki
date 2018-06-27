@@ -3,11 +3,11 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Google-A
       
 [![Chetabahana Project](https://chetabahana.github.io/logo.png)](https://chetabahana.github.io/)    
 ## Navigasi
-* [Home](https://chetabahana.github.io)
+* [Site](https://chetabahana.github.io)
 * [Project](https://github.com/MarketLeader)
-* [Pratinjau](https://github.com/chetabahana/chetabahana.github.io/wiki/Beranda)
+* [Pratinjau](https://github.com/chetabahana/chetabahana.github.io/wiki)
 * [Skema Kerja](https://marketleader.github.io/)
-* [Konsep Dasar](https://github.com/MarketLeader/marketleader.github.io/wiki/Beranda)
+* [Konsep Dasar](https://github.com/MarketLeader/marketleader.github.io/wiki)
 * [Project Tutorial](https://github.com/MarketLeader/Tutorial-HelloWorld/wiki)
 * [Google Sites API](https://github.com/MarketLeader/Google-Sites-API/wiki)
 * [Google Content API](https://github.com/MarketLeader/Google-Content-API/wiki)
@@ -15,4 +15,4 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Google-A
 * [Project Implementasi](https://github.com/MarketLeader/Toko-Chetabahana/wiki)
 
 ### Daftar Isi
-* [[Home]]
+* [[Beranda|Home]]
